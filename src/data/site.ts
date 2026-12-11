@@ -8,7 +8,7 @@ export const profile = {
   availability: "Open to work · Available immediately",
   focusCard: "Full-Stack & Edge Systems",
   intro:
-    "Computer Engineering graduate (B.Sc.) from Universidade Politécnica de Setúbal with hands-on experience taking software from initial requirements all the way to production by covering architecture, code, testing, CI/CD deployment, and documentation. I recently completed a 486-hour full-stack internship at INNOVANOW, where I built and delivered Seatly for an external client. My core stack centers on .NET (C#), Next.js/React (TypeScript) and PostgreSQL. I integrate AI workflows daily to accelerate prototyping and delivery, while maintaining strict standards for code review, security, automated testing, and architectural clarity.",
+    "Computer Engineering graduate (B.Sc.) from Universidade Politécnica de Setúbal with hands-on experience taking software from initial requirements all the way to production. My core stack centers on .NET (C#), Next.js/React (TypeScript) and PostgreSQL. I integrate AI workflows daily to accelerate prototyping and delivery, while maintaining strict standards for code review, security, automated testing, and architectural clarity.",
   email: "leo.gbarreiras@gmail.com",
   resumeUrl: "/Leonardo_Barreiras_CV_EN.pdf",
   resumePtUrl: "/Leonardo_Barreiras_CV_PT.pdf",
