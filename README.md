@@ -1,6 +1,6 @@
 # Leonardo Barreiras · Portfolio
 
-Personal portfolio of **Leonardo Barreiras**, Junior Software Developer (full-stack .NET, Next.js & Android).
+Personal portfolio of **Leonardo Barreiras**, Junior Software Engineer (full-stack .NET & Next.js).
 
 **Live:** [leonardo-barreiras.vercel.app](https://leonardo-barreiras.vercel.app) · **LinkedIn:** [in/leonardo-barreiras](https://www.linkedin.com/in/leonardo-barreiras/)
 

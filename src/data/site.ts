@@ -2,7 +2,7 @@
 
 export const profile = {
   name: "Leonardo Barreiras",
-  role: "Junior Software Developer",
+  role: "Junior Software Engineer",
   focus: "Full-stack .NET, Next.js & Android",
   location: "Almada, Portugal",
   availability: "Open to work · Available immediately",
